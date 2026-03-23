@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>GIM Panel</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="loader">
+  <div class="loader-box">
+    <h2>Initializing System...</h2>
+    <p id="loading-text"></p>
+  </div>
+</div>
+
+<div class="container">
+
+  <div class="card terminal">
+    <img src="logo.gif" class="logo">
+    <h2>GIM Dashboard</h2>
+
+    <p class="desc">
+    GIM was founded by Danish and later came under the leadership of Abu Emwazi. Even without the support of its original founders, GIM continues to operate with a clear purpose: combating Islamophobia, spreading awareness, and actively engaging in online discourse to challenge misinformation and harmful narratives.
+    </p>
+
+    <div class="tabs">
+      <button onclick="switchTab('achievements')">Achievements</button>
+      <button onclick="switchTab('projects')">Projects</button>
+      <button onclick="switchTab('community')">Community</button>
+    </div>
+
+    <div id="terminal-text"></div>
+  </div>
+
+  <div class="card">
+    <h2>Links</h2>
+    <p>Discord: <a href="https://discord.gg/JHFvZhdbPq" target="_blank">Join Server</a></p>
+    <p>Instagram: <a href="https://instagram.com/gimofficial_2014" target="_blank">@gimofficial_2014</a></p>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
